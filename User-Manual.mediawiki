@@ -1,24 +1,24 @@
-=== BOARD SELECTION SCREEN ===
+=== Board Selection Screen ===
 
 
-=== BOARD SCREEN === 
+=== Board Screen === 
 
 When a board is first viewed it will display the default view, which will show limited details of each card. It shows only the type of the card, the time and date it was created, the phase and the card number.
 
 
-=== VIEW === 
+=== View === 
 
-The purpose of a View is to specify the fields to display from the cards. Your administator can set up views of cards which focus on specific fields in the cards, and excludes unneeded fields. By having multiple views available different users can focus on different fields.
+The purpose of a View is to specify the fields to display from the cards. Your administrator can set up views of cards which focus on specific fields in the cards, and excludes unneeded fields. By having multiple views available different users can focus on different fields.
 
 Your administrator will set up views for your board. Clicking the view icon at the top will allow you to select the view you want. This will then change the board view to include the fields that are included in the view.
 
 
-=== QUICK FIND === 
+=== Quick Find === 
 
 The Quick Find allows you to quickly search for a specific card if you know the Card ID.
 
 
-=== FILTER === 
+=== Filter === 
 
 The purpose of a filter is to include only a specific cards that conform to a set of criteria. Filters are set up by your administrator. You can select the filter to use by clicking the Filter Icon at the top of the screen.
 
@@ -27,7 +27,7 @@ In this example we see only cards that have an alert.
 Use filters and views to focus your attention on the information appropriate for the task.
 
 
-=== SEARCH === 
+=== Search === 
 
 Search is similar to a filter, only it allows users to directly specify the search conditions. Open the Search Dialog by clicking on the Search Icon. Three fields must be specified. The first is the field. Select the field you wish to search.
 
@@ -36,13 +36,13 @@ The second field is where you specify the operator to use when running the searc
 The final field is the value. This is the value to use when performing the Search. The Search function will list all cards that match the search in the Board. It does not list cards in other boards.
 
 
-=== EDIT CARD === 
+=== Edit Card === 
 
 Clicking the Edit Card icon on a card will display the field edit screen. The screen is broken up into sections of related information. From here a user can modify any field that they are permitted to. Some fields are read only.
 
 There are four separate screens for a card. The default is the field edit screen. Icons at the top of this screen provide access to the tasks screen, the comment screen and the history screen. 
 
-=== TASKS SCREEN === 
+=== Tasks Screen === 
 
 The Tasks Screen shows all the tasks to complete for a Card, and the current state of the tasks. If complete it shows who completed the task and when.
 
@@ -50,15 +50,31 @@ Clicking this icon will change the state of the task to complete and assign the 
 
 Clicking this icon will change the state of the task to incomplete and remove any existing details of who completed it and when.
 
-=== COMMENTS SCREEN === 
+=== Comments Screen === 
 
 Users can use this screen to add free text comments to be stored against the Card. This screen also displays alerts on the Card.
 
-=== HISTORY SCREEN === 
+=== History Screen === 
 
 The History Screen provides a detailed log of everything that has occurred to a Card. It is read only.
 
-=== MOVE CARD === 
+=== Moving a Card === 
 
 Clicking the Move Card Icon on a Card will show the Change Phase dialog. Select the Phase to move the Card to.
 
+=== Card Locking ===
+
+When a Card is modified by a user is it locked. For a short time only the user that modified it can make further modifications. Cards that are unlocked and able to be modified have a Unlock icon on them. Cards that have been temporarily locked will have a Lock Icon.
+
+=== Card Alerted ===
+
+A Card that has an active Alert will have a red striped background and will show the Alert Icon. Clicking the Alert Icon will display the Alert Dialog. 
+
+
+Alerts stop all automation on the Card until they are dismissed. It is an indication to users that something needs to be corrected before automation can continue. When the Alert Dialog is shown the cross icon at the top will close the dialog without dismissing the Alert. Clicking the 'Dismiss' button will clear the Alert from the card and continue automation.
+
+=== Create Card Screen ===
+
+From the Board Selection Screen users can also Create New Cards. The ability to do this is set up by your administrator. It operates similar to the Field Editor of Cards, only is blank. Some fields that are normally read only may be editable.
+
+Click the 'Submit Form' button at the bottom of the screen to submit the new Card.
