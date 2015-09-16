@@ -1,6 +1,6 @@
 Gravity Workflow Automation
 
-[User Manual]
-[Management Manual]
-[API Documentation]
+[[User Manual]]
+[[Management Manual]]
+[[API Documentation]]
 
