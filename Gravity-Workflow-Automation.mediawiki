@@ -5,4 +5,5 @@ This is the home of Gravity Workflow Automation. Written to address the needs of
 * [[Management Manual]]
 * [[API Documentation]]
 * [[Development Roadmap]]
+* [[Credits]]
 
