@@ -1,0 +1,14 @@
+Gravity is the result of many people working together, each contributing important ideas and effort in delivering what Gravity is today.
+
+* Peter Harrison (Architecture, Design, Java Developer)
+* Jovica Mrkela (Design)
+* Olly Carlier (Design, Scrum Master, Analyst)
+* Cameron Mclean (Web Development)
+* Kevin Patel (Java Developer)
+* Darren Pitt (Java Developer)
+* Simon Lane (Product Owner, Design)
+* Mark Perkins (Design)
+* Jamie Baldock (Product Owner, Design)
+* Graeme Cleave (Product Owner, Design)
+
+This is not a exhaustive list of those who have contributed. We look forward to many more contributing as the project grows.
