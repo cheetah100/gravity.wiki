@@ -11,4 +11,6 @@ Gravity is the result of many people working together, each contributing importa
 * Jamie Baldock (Product Owner, Design)
 * Graeme Cleave (Product Owner, Design)
 
-This is not a exhaustive list of those who have contributed. We look forward to many more contributing as the project grows.
+This is not a exhaustive list of those who have contributed.
+
+We look forward to many more contributing as the project grows.
