@@ -18,25 +18,15 @@ The Gravity Web Application war file can simply be dropped into a Tomcat webapp 
 
 **/etc/gravity.conf**
 `java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory`
-
 `java.naming.provider.url=jnp://127.0.0.1:2099`
-
 `cache.clearschedule=0 0 0 * * *`
-
 `automation.delay=60`
-
 `repository.listener.enabled=true`
-
 `repository.url=http://localhost:8090/jackrabbit-webapp-2.6.5/rmi`
-
 `bulletin.username=boo`
-
 `bulletin.password=boo`
-
 `bulletin.url=bpp`
-
 `bulletin.from=boo`
-
 `bulletin.ratecode=boo`
 
 When multiple Tomcat instances are configured to run Gravity they will communicate via HornetQ to determine a 'leader' which will handle special functions like generation of unique identifiers and running scheduled tasks. If the leader goes offline another server will be elected leader.
