@@ -17,6 +17,7 @@ HornetQ JMS Server has several different configurations. The way we currently ru
 The Gravity Web Application war file can simply be dropped into a Tomcat webapp directory. It depends on two configuration files being placed in the /etc directory of your server, gravity.conf and hornetq.conf. The configuration points to the URL for the JackRabbit RMI URL exposed in tomcat and the HornetQ RMI port.
 
 **/etc/gravity.conf**
+<code>
 java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory
 java.naming.provider.url=jnp://127.0.0.1:2099
 cache.clearschedule=0 0 0 * * *
@@ -27,7 +28,8 @@ bulletin.username=boo
 bulletin.password=boo
 bulletin.url=bpp
 bulletin.from=boo
-{{{bulletin.ratecode=boo}}}
+bulletin.ratecode=boo
+</code>
 
 When multiple Tomcat instances are configured to run Gravity they will communicate via HornetQ to determine a 'leader' which will handle special functions like generation of unique identifiers and running scheduled tasks. If the leader goes offline another server will be elected leader.
 
