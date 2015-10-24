@@ -3,6 +3,7 @@
 [ POST /gravity/spring/board ]
 
 **Body:**
+
 	{
 	   "name":"Membership Demo",
 	   "templates":{
