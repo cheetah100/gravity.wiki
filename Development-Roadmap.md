@@ -23,7 +23,7 @@ There are two concerns with Oak:
 * That it requires specific action to index fields. Currently everything is indexed by default.
 * That it does not have the facility to count the number of child nodes of a node.
 
-[NOTE: The main codebase has moved to Jackrabbit Oak]
+_[NOTE: The main codebase has moved to Jackrabbit Oak]_
 
 ### Application Server Platform
 
