@@ -23,6 +23,8 @@ There are two concerns with Oak:
 * That it requires specific action to index fields. Currently everything is indexed by default.
 * That it does not have the facility to count the number of child nodes of a node.
 
+[NOTE: The main codebase has moved to Jackrabbit Oak]
+
 ### Application Server Platform
 
 Currently Gravity is deployed as a single monolithic WAR file into Tomcat. This approach means that all the services code needs to be included in the WAR itself. OSGi gives us an alternative, as it means we could have a Application Server were we could install or upgrade services at runtime. Services would no longer need to be built into the Gravity binary, rather they could be deployed as separate independent services.
