@@ -2,11 +2,26 @@
 
 Gravity requires a number of subsystems to function. It uses JackRabbit, a Java Content Repository, to store data and configurations. Currently we connect to JackRabbit over RMI. We run JackRabbit on a Tomcat instance. In order to communicate between nodes of the Gravity cluster we use the HornetQ Java Message Queue. HornetQ runs in it's own JVM, and can also be clustered across multiple servers. The Gravity web application runs in a separate instance of Tomcat.
 
-### JackRabbit
 
-JackRabbit 2.X is a complex system. It is possible to download the Web Application distribution as a war file and run it directly in Tomcat. This will establish a very simple file based repository. File based repositories are not recommended as they cannot be clustered easily. Current production implementations of JackRabbit use MySQL for the underlying storage which requires changes to the JackRabbit configuration. Using a database means you can have more than one JackRabbit instance. Even this approach results in a single point of failure at the database however.
+### JackRabbit 
 
-JackRabbit Oak is a major rewrite of JackRabbit which utilizes MongoDB as a distributed NoSQL storage system rather than SQL databases like MySQL. When making the decision on the storage mechanism for Gravity we kept in mind that JackRabbit Oak would provide a true distributed storage system in the near future. JackRabbit Oak is now production ready according to the JackRabbit team, but we have not been able to verify it with Gravity at this point. In the near future we will attempt to certify JackRabbit Oak with Gravity.
+Gravity was originally developed using the JackRabbit 2.X series. It was run in a separate VM from Gravity nodes. We have now moved to the next version of Jackrabbit; Oak. JackRabbit Oak is a major rewrite of JackRabbit which utilizes MongoDB as a distributed NoSQL storage system rather than SQL databases like MySQL. JackRabbit Oak is now production ready according to the JackRabbit team. Jackrabbit Oak is now included in the Gravity binary. It therefore no longer requires a separate VM, and connects directly to MongoDB from each Gravity node.
+
+### MongoDB
+
+The preferred environment for running MongoDB is Ubuntu 14.4. Follow the below instructions for setting up MongoDB on each server:
+
+https://docs.mongodb.org/v3.0/tutorial/install-mongodb-on-ubuntu/
+
+There are multiple ways to deploy MongoDB. You can run MongoDB stand alone, and in a development environment you can run MongoDB on the same machine as Gravity. There are two other deployment architectures for MongoDB; replica sets and shards. Replica sets replicates all the data to slaves. Typically there will be three servers, the primary and two secondary. Potentially you can query the replica sets to take load off the primary. If the primary fails a election is held to vote for one of the secondary servers to take over as primary, providing high availability.
+
+https://docs.mongodb.org/manual/tutorial/deploy-replica-set/#verify-the-initial-replica-set-configuration
+
+The other approach is Shards, where the data set is split up based on the values of certain fields. This approach appears to be somewhat more complex than replica sets, but provides a more scalable solution as every node is involved equally. 
+
+http://www.javahotchocolate.com/notes/mongodb-sharding.html
+
+https://docs.mongodb.org/manual/tutorial/deploy-shard-cluster/
 
 ### HornetQ
 
