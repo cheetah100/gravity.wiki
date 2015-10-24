@@ -21,6 +21,14 @@
 * [[Get View|GetViewRESTAPI]]
 * [[Delete View|DeleteViewRESTAPI]]
 
+### Filter Calls 
+**[ /gravity/spring/board/{boardId}/filter/{filterid} ]**
+
+* [[List Views|ListFiltersRESTAPI]]
+* [[Create View|CreateFilterRESTAPI]]
+* [[Get View|GetFilterRESTAPI]]
+* [[Delete View|DeleteFilterRESTAPI]]
+
 ### Rule Calls 
 **[ /gravity/spring/board/{boardId}/rule/{ruleid} ]**
 
