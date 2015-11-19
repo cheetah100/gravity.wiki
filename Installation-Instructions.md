@@ -2,14 +2,9 @@
 
 Gravity requires a number of subsystems to function. It uses JackRabbit, a Java Content Repository, to store data and configurations. Currently we connect to JackRabbit over RMI. We run JackRabbit on a Tomcat instance. In order to communicate between nodes of the Gravity cluster we use the HornetQ Java Message Queue. HornetQ runs in it's own JVM, and can also be clustered across multiple servers. The Gravity web application runs in a separate instance of Tomcat.
 
-
-### JackRabbit 
-
-Gravity was originally developed using the JackRabbit 2.X series. It was run in a separate VM from Gravity nodes. We have now moved to the next version of Jackrabbit; Oak. JackRabbit Oak is a major rewrite of JackRabbit which utilizes MongoDB as a distributed NoSQL storage system rather than SQL databases like MySQL. JackRabbit Oak is now production ready according to the JackRabbit team. Jackrabbit Oak is now included in the Gravity binary. It therefore no longer requires a separate VM, and connects directly to MongoDB from each Gravity node.
-
 ### MongoDB
 
-The preferred environment for running MongoDB is Ubuntu 14.04. Follow the below instructions for setting up MongoDB on each server:
+Gravity uses Jackrabbit Oak which is included in the Gravity binary. Jackrabbit Oak connects to MongoDB from each Gravity node. The preferred environment for running MongoDB is Ubuntu 14.04. Follow the below instructions for setting up MongoDB on each server:
 
 https://docs.mongodb.org/v3.0/tutorial/install-mongodb-on-ubuntu/
 
