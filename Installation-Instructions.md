@@ -22,6 +22,33 @@ https://docs.mongodb.org/manual/tutorial/deploy-shard-cluster/
 
 HornetQ JMS Server has several different configurations. The way we currently run it in production is as a single stand alone server. It is configured without any persistent storage with in memory messages only. Gravity does not depend on the persistence of queues, but performance is important, hence why we do not configure persistence. It is possible to cluster HornetQ servers, although we have found some issues trying to run it in a VM. We connect to HornetQ though RMI.
 
+HornetQ is easily installed by downloading the binary from the web site 
+
+http://hornetq.jboss.org/downloads
+
+Usually this can be installed into the /opt directory of your server. You will need to configure the queues and topics that Gravity uses. These are defined in the hornetq-jms.xml file. Add the following XML configuration to this file.
+
+   <queue name="gravityEvents">
+      <entry name="/queue/gravityEvents"/>
+   </queue>
+
+   <topic name="gravityCacheInvalidation">
+      <entry name="/topic/gravityCacheInvalidation"/>
+   </topic>
+
+   <topic name="gravityCardLocking">
+      <entry name="/topic/gravityCardLocking"/>
+   </topic>
+
+   <topic name="gravityPhaseChange">
+      <entry name="/topic/gravityPhaseChange"/>
+   </topic>
+
+   <topic name="gravityIdGenerator">
+      <entry name="/topic/gravityIdGenerator"/>
+   </topic>
+
+
 ### Gravity Web Application
 
 The Gravity Web Application war file can simply be dropped into a Tomcat webapp directory. It depends on two configuration files being placed in the /etc directory of your server, gravity.conf and hornetq.conf. The configuration points to the URL for the JackRabbit RMI URL exposed in tomcat and the HornetQ RMI port.
