@@ -28,7 +28,8 @@ http://hornetq.jboss.org/downloads
 
 Usually this can be installed into the /opt directory of your server. You will need to configure the queues and topics that Gravity uses. These are defined in the hornetq-jms.xml file. Add the following XML configuration to this file.
 
-'   <queue name="gravityEvents">
+`
+   <queue name="gravityEvents">
       <entry name="/queue/gravityEvents"/>
    </queue>
 
@@ -46,7 +47,8 @@ Usually this can be installed into the /opt directory of your server. You will n
 
    <topic name="gravityIdGenerator">
       <entry name="/topic/gravityIdGenerator"/>
-   </topic>'
+   </topic>
+`
 
 
 ### Gravity Web Application
