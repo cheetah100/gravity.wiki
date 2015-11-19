@@ -9,7 +9,7 @@ Gravity was originally developed using the JackRabbit 2.X series. It was run in 
 
 ### MongoDB
 
-The preferred environment for running MongoDB is Ubuntu 14.4. Follow the below instructions for setting up MongoDB on each server:
+The preferred environment for running MongoDB is Ubuntu 14.04. Follow the below instructions for setting up MongoDB on each server:
 
 https://docs.mongodb.org/v3.0/tutorial/install-mongodb-on-ubuntu/
 
