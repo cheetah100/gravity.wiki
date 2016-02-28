@@ -9,6 +9,7 @@ In relation to Website:
 
 Bugs / Feature:
 
+From Customer A:
 * Back Button closes the session. May need to disable back, or change its function.
 * Click on the Card should open it, rather than small buttons.
 * Option to do a open search on all fields.
@@ -18,5 +19,10 @@ Bugs / Feature:
 * Could be columns rather than cards (or allow different views styles).
 * Needs a Quick Sort.
 * Improve information density.
+
+From Customer B:
+* Needs to have reporting / dashboard to show process health.
+* Complex data types. Currently Gravity supports flat data only; aka simple fields. We need complex types and lists.
+
 
 
