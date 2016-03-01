@@ -24,5 +24,7 @@ From Customer B:
 * Needs to have reporting / dashboard to show process health.
 * Complex data types. Currently Gravity supports flat data only; aka simple fields. We need complex types and lists.
 
+From Customer C:
+* Dealing with failures; introduce a retry strategy for actions / tasks.
 
 
