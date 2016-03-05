@@ -1,3 +1,5 @@
+There are instructions for building Gravity from source code. If you simply want to deploy it you can download the latest binary release. If you are looking for a demo you can go to http://gravitydemo.devcentre.org.
+
 Required Infrastructure:
 * Java 1.7 + 
 * Maven2
