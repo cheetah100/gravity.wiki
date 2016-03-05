@@ -61,36 +61,27 @@ Gravity requires two configuration files being placed in the /etc directory of y
 
 **/etc/gravity.conf**
 
-`java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory`
-
-`java.naming.provider.url=jnp://127.0.0.1:2099`
-
-`cache.clearschedule=0 0 0 * * *`
-
-`automation.delay=60`
-
-`repository.listener.enabled=true`
-
-`repository.url=http://localhost:8090/jackrabbit-webapp-2.6.5/rmi`
-
-`bulletin.username=boo`
-
-`bulletin.password=boo`
-
-`bulletin.url=bpp`
-
-`bulletin.from=boo`
-
-`bulletin.ratecode=boo`
+```
+java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory
+java.naming.provider.url=jnp://127.0.0.1:2099
+cache.clearschedule=0 0 0 * * *
+automation.delay=60
+repository.listener.enabled=true
+repository.url=http://localhost:8090/jackrabbit-webapp-2.6.5/rmi
+bulletin.username=boo
+bulletin.password=boo
+bulletin.url=bpp
+bulletin.from=boo
+bulletin.ratecode=boo
+```
 
 **/etc/hornetq.conf**
 
-`java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory'
-
-`java.naming.provider.url=jnp://localhost:2099'
-
-'java.naming.factory.url.pkgs=org.jboss.naming:org.jnp.interfaces'
-
+```
+java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory
+java.naming.provider.url=jnp://localhost:2099
+java.naming.factory.url.pkgs=org.jboss.naming:org.jnp.interfaces
+```
 
 Once these jars and configuration files are in place the Gravity Web Application war file (see Build Instructions) can be dropped into the Tomcat webapp directory. 
 
