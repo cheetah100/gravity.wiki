@@ -67,9 +67,9 @@ Before deploying the Gravity Web Application into a tomcat instance you will nee
 * jboss-mc.jar
 * jcr-2.0.jar
 
-The HornetQ jars are not included in Gravity because the actual JMS system used can be swapped out. You could user ActiveMQ. Also, you should use the jars that come with the HornetQ installation provide. JCR-2 is required by JackRabbit. The JBoss-mc jar is currently also required to supply JMS classes.
+The HornetQ jars are not included in Gravity because the actual JMS system used can be swapped out. You could use ActiveMQ or any other JMS implementation. You should use the jars that come with the HornetQ installation. JCR-2 is required by JackRabbit. The jboss-mc jar is currently required to supply JMS classes.
 
-It depends on two configuration files being placed in the /etc directory of your server, gravity.conf and hornetq.conf. The configuration points to the URL for the JackRabbit RMI URL exposed in tomcat and the HornetQ RMI port.
+Gravity requires two configuration files being placed in the /etc directory of your server, gravity.conf and hornetq.conf. The configuration points to the URL for the JackRabbit RMI URL exposed in tomcat and the HornetQ RMI port.
 
 **/etc/gravity.conf**
 
