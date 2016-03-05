@@ -60,32 +60,36 @@ Usually this can be installed into the /opt directory of your server. You will n
 
 ### Gravity Web Application
 
-The Gravity Web Application war file can simply be dropped into a Tomcat webapp directory. It depends on two configuration files being placed in the /etc directory of your server, gravity.conf and hornetq.conf. The configuration points to the URL for the JackRabbit RMI URL exposed in tomcat and the HornetQ RMI port.
+Before deploying the Gravity Web Application into a tomcat instance you will need to copy a few jars into the /lib directory of Tomcat:
+* hornetq-commons.jar
+* hornetq-core-client.jar
+* hornetq-jms-client.jar
+* jboss-mc.jar
+* jcr-2.0.jar
+
+The HornetQ jars are not included in Gravity because the actual JMS system used can be swapped out. You could user ActiveMQ. Also, you should use the jars that come with the HornetQ installation provide. JCR-2 is required by JackRabbit. The JBoss-mc jar is currently also required to supply JMS classes.
+
+It depends on two configuration files being placed in the /etc directory of your server, gravity.conf and hornetq.conf. The configuration points to the URL for the JackRabbit RMI URL exposed in tomcat and the HornetQ RMI port.
 
 **/etc/gravity.conf**
 `java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory`
-
 `java.naming.provider.url=jnp://127.0.0.1:2099`
-
 `cache.clearschedule=0 0 0 * * *`
-
 `automation.delay=60`
-
 `repository.listener.enabled=true`
-
 `repository.url=http://localhost:8090/jackrabbit-webapp-2.6.5/rmi`
-
 `bulletin.username=boo`
-
 `bulletin.password=boo`
-
 `bulletin.url=bpp`
-
 `bulletin.from=boo`
-
 `bulletin.ratecode=boo`
+
+Once these jars are in place the Gravity Web Application war file (see Build Instructions) can be dropped into the Tomcat webapp directory. 
+
 
 
 When multiple Tomcat instances are configured to run Gravity they will communicate via HornetQ to determine a 'leader' which will handle special functions like generation of unique identifiers and running scheduled tasks. If the leader goes offline another server will be elected leader.
 
 What this means is that if you have two or three Gravity web application servers you can stop and update one instance while the others take responsibility. A Gravity Cluster should therefore never require downtime.
+
+
