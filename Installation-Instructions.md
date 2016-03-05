@@ -1,6 +1,6 @@
 ### Overview
 
-Gravity requires a number of subsystems to function. It uses JackRabbit, a Java Content Repository, to store data and configurations. Currently we connect to JackRabbit over RMI. We run JackRabbit on a Tomcat instance. In order to communicate between nodes of the Gravity cluster we use the HornetQ Java Message Queue. HornetQ runs in it's own JVM, and can also be clustered across multiple servers. The Gravity web application runs in a separate instance of Tomcat.
+Gravity requires a number of subsystems to function. In order to communicate between nodes of the Gravity cluster we use the HornetQ Java Message Queue. HornetQ runs in it's own JVM, and can also be clustered across multiple servers. The Gravity web application runs in a separate instance of Tomcat.
 
 ### MongoDB
 
