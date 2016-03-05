@@ -60,9 +60,7 @@ The HornetQ jars are not included in Gravity because the actual JMS system used 
 Gravity requires two configuration files being placed in the /etc directory of your server, gravity.conf and hornetq.conf. The configuration points to the URL for the JackRabbit RMI URL exposed in tomcat and the HornetQ RMI port.
 
 **/etc/gravity.conf**
-
-```
-java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory
+```java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory
 java.naming.provider.url=jnp://127.0.0.1:2099
 cache.clearschedule=0 0 0 * * *
 automation.delay=60
@@ -76,9 +74,7 @@ bulletin.ratecode=boo
 ```
 
 **/etc/hornetq.conf**
-
-```
-java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory
+```java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory
 java.naming.provider.url=jnp://localhost:2099
 java.naming.factory.url.pkgs=org.jboss.naming:org.jnp.interfaces
 ```
