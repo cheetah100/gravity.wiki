@@ -28,35 +28,23 @@ http://hornetq.jboss.org/downloads
 
 Usually this can be installed into the /opt directory of your server. You will need to configure the queues and topics that Gravity uses. These are defined in the hornetq-jms.xml file. Add the following XML configuration to this file.
 
-`   <queue name="gravityEvents">`
-
-      `<entry name="/queue/gravityEvents"/>`
-
-   `</queue>`
-
-   `<topic name="gravityCacheInvalidation">`
-
-      `<entry name="/topic/gravityCacheInvalidation"/>`
-
-   `</topic>`
-
-   `<topic name="gravityCardLocking">`
-
-      `<entry name="/topic/gravityCardLocking"/>`
-
-   `</topic>`
-
-   `<topic name="gravityPhaseChange">`
-
-      `<entry name="/topic/gravityPhaseChange"/>`
-
-   `</topic>`
-
-   `<topic name="gravityIdGenerator">`
-
-      `<entry name="/topic/gravityIdGenerator"/>`
-
-   `</topic>`
+'''
+<queue name="gravityEvents">`
+    <entry name="/queue/gravityEvents"/>
+</queue>
+<topic name="gravityCacheInvalidation">
+     <entry name="/topic/gravityCacheInvalidation"/>
+</topic>
+<topic name="gravityCardLocking">
+    <entry name="/topic/gravityCardLocking"/>
+</topic>
+<topic name="gravityPhaseChange">
+    <entry name="/topic/gravityPhaseChange"/>
+</topic>
+<topic name="gravityIdGenerator">
+    <entry name="/topic/gravityIdGenerator"/>`
+</topic>
+'''
 
 ### Gravity Web Application
 
