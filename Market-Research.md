@@ -27,4 +27,7 @@ From Customer B:
 From Customer C:
 * Dealing with failures; introduce a retry strategy for actions / tasks.
 
+From Customer D:
+* Need to support the ability to send newsletters by email.
+* Need to be able to send arbitrary emails out.
 
