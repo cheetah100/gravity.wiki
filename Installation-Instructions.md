@@ -57,11 +57,11 @@ Before deploying the Gravity Web Application into a tomcat instance you will nee
 
 The HornetQ jars are not included in Gravity because the actual JMS system used can be swapped out. You could use ActiveMQ or any other JMS implementation. You should use the jars that come with the HornetQ installation. JCR-2 is required by JackRabbit. The jboss-mc jar is currently required to supply JMS classes.
 
-Gravity requires two configuration files being placed in the /etc directory of your server, gravity.conf and hornetq.conf. The configuration points to the URL for the JackRabbit RMI URL exposed in tomcat and the HornetQ RMI port.
+Gravity requires a configuration file in the /etc directory of your server called gravity.conf.
 
 **/etc/gravity.conf**
-```java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory
-java.naming.provider.url=jnp://127.0.0.1:2099
+```hornetq.server=localhost
+hornetq.port=5445
 cache.clearschedule=0 0 0 * * *
 automation.delay=60
 repository.listener.enabled=true
@@ -73,13 +73,7 @@ bulletin.from=boo
 bulletin.ratecode=boo
 ```
 
-**/etc/hornetq.conf**
-```java.naming.factory.initial=org.jnp.interfaces.NamingContextFactory
-java.naming.provider.url=jnp://localhost:2099
-java.naming.factory.url.pkgs=org.jboss.naming:org.jnp.interfaces
-```
-
-Once these jars and configuration files are in place the Gravity Web Application war file (see Build Instructions) can be dropped into the Tomcat webapp directory. 
+Once these jars and configuration file are in place the Gravity Web Application war file (see Build Instructions) can be dropped into the Tomcat webapp directory. 
 
 When multiple Tomcat instances are configured to run Gravity they will communicate via HornetQ to determine a 'leader' which will handle special functions like generation of unique identifiers and running scheduled tasks. If the leader goes offline another server will be elected leader.
 
