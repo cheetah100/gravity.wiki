@@ -14,6 +14,6 @@ Gravity itself is a Java Web Application. Once you have built and installed jack
 https://github.com/cheetah100/gravity.git
 
 You can then build the war file with mavn:
-* man clean install
+* mvn clean install
 
 This will generate a war file in the target directory which can be dropped into the webapps directory of a tomcat install.
