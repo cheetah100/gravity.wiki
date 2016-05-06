@@ -60,7 +60,8 @@ The HornetQ jars are not included in Gravity because the actual JMS system used 
 Gravity requires a configuration file in the /etc directory of your server called gravity.conf.
 
 **/etc/gravity.conf**
-```hornetq.server=localhost
+```b
+hornetq.server=localhost
 hornetq.port=5445
 cache.clearschedule=0 0 0 * * *
 automation.delay=60
