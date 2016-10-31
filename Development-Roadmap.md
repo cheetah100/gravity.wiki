@@ -31,6 +31,11 @@ Currently Gravity is deployed as a single monolithic WAR file into Tomcat. This 
 
 This means a number of fundamental changes. First we would need to migrate from Tomcat to something like WildFly (JBoss) which gives us a OSGi container. We would then need to modify the Gravity binary to run as a OSGi Bundle. We would then need to modify the execution plugin to resolve services using OSGi. We would not retain the old mechanism of instantiation of services inside Spring.
 
+An alternative to the OSGi approach would be a Microservices approach, where new services are deployed as web services and their interfaces registered with Gravity to make them available. In this architecture new services would not be deployed into the same JVM at all, rather they would run in their own JVM, or perhaps even in their own container. 
+
+One 'lightweight' container approach is Docker. This allows a image to be easily configured and deployed into a virtual environment. The upside compared to OSGI is that it maintains a level of operating system isolation so that one service cannot impact other services. The downside is that if there are many individual services resources cannot be shared. OSGi provides the ability to share common resources efficiently while maintaining logical isolation and strict access via contract/interface.
+
+
 ### Utilizing Other Applications Services
 
 There are other open source applications which have suites of useful endpoints and services that could be used by Gravity. Rather than reinventing the wheel it should be possible to write adapter plugins which make it possible to call classes written for Spring Integration, JBoss ESB, or Mule. This will enable us to leverage existing code bases without taking on the responsibility of maintaining them.
