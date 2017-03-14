@@ -10,7 +10,6 @@ The execution plugin is used to call beans that are configured inside Gravity, b
 + **properties**: Map of Properties to set, usually used in the parameters.
 + **parameters**: Ordered List of Parameters to pass the method.
 
-`
       "send-application-confirmation": {
             "name": "send-application-confirmation",
             "resource": "emailSenderAction",
@@ -37,7 +36,6 @@ The execution plugin is used to call beans that are configured inside Gravity, b
                "password"
             ]
          }   
-`
 
 # Move Plugin 
 
