@@ -2,13 +2,13 @@
 
 The execution plugin is used to call beans that are configured inside Gravity, but that do not implement the Plugin interface.
 
-**resource**: Name of the Bean to call.
-**method**: Method to Call.
-**response**: Field Name to store the Return Value.
-**order**: Numeric value controlling the order inside the Action Chain.
-**type**: "execute"
-**properties**: Map of Properties to set, usually used in the parameters.
-**parameters**: Ordered List of Parameters to pass the method.
++ **resource**: Name of the Bean to call.
++ **method**: Method to Call.
++ **response**: Field Name to store the Return Value.
++ **order**: Numeric value controlling the order inside the Action Chain.
++ **type**: "execute"
++ **properties**: Map of Properties to set, usually used in the parameters.
++ **parameters**: Ordered List of Parameters to pass the method.
 
 # Move Plugin 
 
