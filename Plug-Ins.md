@@ -10,6 +10,7 @@ The execution plugin is used to call beans that are configured inside Gravity, b
 + **properties**: Map of Properties to set, usually used in the parameters.
 + **parameters**: Ordered List of Parameters to pass the method.
 
+**Example Action**
       "send-application-confirmation": {
             "name": "send-application-confirmation",
             "resource": "emailSenderAction",
@@ -39,7 +40,23 @@ The execution plugin is used to call beans that are configured inside Gravity, b
 
 # Move Plugin 
 
-The move plugin is a convenience that allows you to easily move a card to a new phase.
+The move plugin allows you to easily move a card to a new phase.
+
++ **resource**: ID of the phase to move to
++ **method**: ""
++ **response**: 
++ **order**: Numeric value controlling the order inside the Action Chain.
++ **type**: "move"
+
+**Example Action**
+        "move-card":    {
+          "name": "move-card",
+          "resource": "current",
+          "method": "",
+          "response": "card",
+          "order": 1,
+          "type":"move"
+        }
 
 # Object Mapper Plugin 
 
