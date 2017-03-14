@@ -10,33 +10,34 @@ The execution plugin is used to call beans that are configured inside Gravity, b
 + **properties**: Map of Properties to set, usually used in the parameters.
 + **parameters**: Ordered List of Parameters to pass the method.
 
-
-   `   "send-application-confirmation": {`
-            `"name": "send-application-confirmation",`
-            `"resource": "emailSenderAction",`
-            `"method": "sendSecureEmail",`
-            `"response": "emailresponse",`
-            `"order": 2,`
-            `"type": "execute",`
-            `"properties": {`
-            	`"subject":"Demo Membership Application Confirmation",`
-            	`"bcc":"cheetah100@gmail.com",`
-            	`"from":"cheetah100@devcentre.org",`
-            	`"replyTo":"gravity@devcentre.org",`
-            	`"host":"mail.devcentre.org",`
-            	`"password":"dfgdg"`
-            `},`
-            `"parameters": [`
-               `"subject", `
-               `"emailBody", `
-               `"email", `
-               `"bcc", `
-               `"from", `
-               `"replyTo",`
-               `"host",`
-               `"password"`
-            `]`
-         `}   `
+`
+      "send-application-confirmation": {
+            "name": "send-application-confirmation",
+            "resource": "emailSenderAction",
+            "method": "sendSecureEmail",
+            "response": "emailresponse",
+            "order": 2,
+            "type": "execute",
+            "properties": {
+            	"subject":"Demo Message",
+            	"bcc":"test@gmail.com",
+            	"from":"test@devcentre.org",
+            	"replyTo":"test@devcentre.org",
+            	"host":"mail.devcentre.org",
+            	"password":"notmypassword"
+            },
+            "parameters": [
+               "subject", 
+               "emailBody", 
+               "email", 
+               "bcc", 
+               "from", 
+               "replyTo",
+               "host",
+               "password"
+            ]
+         }   
+`
 
 # Move Plugin 
 
